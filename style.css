@@ -1,0 +1,48 @@
+/* Centering the entire container on the viewport */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f5f5; /* Light gray background matching your screenshot */
+  font-family: -apple-system, sans-serif;
+}
+
+/* Centering the items inside the profile card */
+.screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Profile Image styling */
+.photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 60px; /* Makes it a circle */
+  object-fit: cover;
+}
+
+/* Input Field styling */
+.text-input {
+  height: 40px;
+  margin: 12px;
+  border: 1px solid #000;
+  padding: 10px;
+  width: 200px;
+  box-sizing: border-box;
+  text-align: left;
+  background-color: #fff;
+}
+
+/* Typography styling */
+.name {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 12px;
+  color: #000;
+}
